@@ -1,6 +1,6 @@
 # rory-salesforce-claude-skills
 
-A collection of Claude Code skills for Salesforce Commerce demos, built and maintained by [@rory-wickham](https://github.com/rory-wickham).
+A collection of Claude Code skills for Salesforce Commerce demos, built and maintained by [@RoryWickham](https://github.com/RoryWickham).
 
 Skills are organized by Salesforce product area. Each folder contains one or more `.md` skill files plus example scripts where relevant.
 
@@ -9,7 +9,7 @@ Skills are organized by Salesforce product area. Each folder contains one or mor
 Clone this repo into your Claude Code commands directory:
 
 ```bash
-git clone https://github.com/rory-wickham/rory-salesforce-claude-skills.git ~/.claude/commands/salesforce
+git clone https://github.com/RoryWickham/rory-salesforce-claude-skills.git ~/.claude/commands/salesforce
 ```
 
 Skills are then invocable by path, e.g.:
